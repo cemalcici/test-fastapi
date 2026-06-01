@@ -2,7 +2,8 @@ from fastapi import APIRouter, HTTPException, status
 from typing import List
 
 from app.database import SessionDep
-from app.schemas import Task, TaskCreate, TaskUpdate
+from app.models import Task
+from app.schemas import TaskCreate, TaskUpdate
 from app import crud
 
 router = APIRouter(prefix="/tasks", tags=["tasks"])
